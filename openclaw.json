@@ -1,0 +1,39 @@
+{
+  "gateway": {
+    "mode": "local",
+    "port": 28008,
+    "bind": "loopback",
+    "auth": {
+      "mode": "password",
+      "password": "ledgerai2024!"
+    },
+    "controlUi": {
+      "enabled": true
+    }
+  },
+  "models": {
+    "mode": "merge",
+    "providers": {
+      "openrouter": {
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "apiKey": {
+          "source": "env",
+          "provider": "default",
+          "id": "OPENAI_API_KEY"
+        },
+        "models": [
+          {
+            "id": "meta-llama/llama-3-70b-instruct",
+            "name": "Llama 3 70B (OpenRouter)",
+            "api": "openai-completions"
+          },
+          {
+            "id": "anthropic/claude-3.5-sonnet",
+            "name": "Claude 3.5 Sonnet (OpenRouter)",
+            "api": "openai-completions"
+          }
+        ]
+      }
+    }
+  }
+}
