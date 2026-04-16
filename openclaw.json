@@ -4,10 +4,9 @@
     "port": 28008,
     "bind": "lan",
     "auth": {
-      "mode": "token",
-      "token": "ledgerai2024token"
+      "mode": "none"
     },
-    "trustedProxies": ["10.0.1.0/24", "172.16.0.0/12", "127.0.0.1/8"],
+    "trustedProxies": ["10.0.0.0/8", "172.16.0.0/12", "127.0.0.0/8"],
     "controlUi": {
       "enabled": true,
       "allowedOrigins": ["https://openclaw.ledgerai.digital"]
@@ -25,13 +24,13 @@
         },
         "models": [
           {
-            "id": "meta-llama/llama-3-70b-instruct",
-            "name": "Llama 3 70B (OpenRouter)",
+            "id": "anthropic/claude-3.5-sonnet",
+            "name": "Claude 3.5 Sonnet",
             "api": "openai-completions"
           },
           {
-            "id": "anthropic/claude-3.5-sonnet",
-            "name": "Claude 3.5 Sonnet (OpenRouter)",
+            "id": "openai/gpt-4o",
+            "name": "GPT-4o",
             "api": "openai-completions"
           }
         ]
