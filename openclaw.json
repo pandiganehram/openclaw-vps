@@ -8,7 +8,8 @@
       "password": "ledgerai2024!"
     },
     "controlUi": {
-      "enabled": true
+      "enabled": true,
+      "allowedOrigins": ["https://openclaw.ledgerai.digital"]
     }
   },
   "models": {
