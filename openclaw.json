@@ -4,8 +4,8 @@
     "port": 28008,
     "bind": "lan",
     "auth": {
-      "mode": "password",
-      "password": "ledgerai2024!"
+      "mode": "token",
+      "token": "ledgerai2024token"
     },
     "controlUi": {
       "enabled": true,
