@@ -2,7 +2,7 @@
   "gateway": {
     "mode": "local",
     "port": 28008,
-    "bind": "loopback",
+    "bind": "lan",
     "auth": {
       "mode": "password",
       "password": "ledgerai2024!"
